@@ -1,5 +1,5 @@
 /* ==========================================================================
-   EMIR // PORTFOLIO STYLESHEET (Cyber Clean OLED & Glassmorphism)
+   EMR LABS // PORTFOLIO STYLESHEET (Cyber Clean OLED & Glassmorphism)
    ========================================================================== */
 
 :root {
@@ -1049,3 +1049,6 @@ body {
   .modal-box { padding: 24px 18px; max-height: 90vh; }
   .modal-title { font-size: 1.5rem; }
 }
+
+/* Tek proje düzeni */
+.projects-grid.single { grid-template-columns: minmax(0, 560px); justify-content: center; }
